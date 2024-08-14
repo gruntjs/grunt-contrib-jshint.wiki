@@ -1,0 +1,1 @@
+https://github.com/gruntjs/grunt-contrib-jshint.wiki.git
